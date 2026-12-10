@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pavasmaurya.github.io/sitemap.xml
